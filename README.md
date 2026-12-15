@@ -113,7 +113,7 @@ python plan_path.py --map wharton --query 0
 
 ### Other paper maps
 
-After placing `maps/humphreys.pkl` and `maps/rainier.pkl`:
+Run the included Humphreys and Rainier maps with:
 
 ```bash
 python build_abstraction.py --map humphreys
@@ -132,9 +132,14 @@ options remain available for diagnostic, non-paper runs.
 
 ```bibtex
 @article{meshram2026clear,
-  title={CLEAR: A Semantic-Geometric Terrain Abstraction for Large-Scale Unstructured Environments},
   author={Meshram, Pranay and Adhivarahan, Charuvahan and Esfahani, Ehsan Tarkesh and Chowdhury, Souma and Wang, Chen and Dantu, Karthik},
-  journal={arXiv preprint arXiv:2601.13361},
-  year={2026}
+  title={{CLEAR}: A Semantic--Geometric Terrain Abstraction for Large-Scale Unstructured Environments},
+  journal={IEEE Robotics and Automation Letters},
+  volume={11},
+  number={10},
+  pages={11394--11401},
+  year={2026},
+  doi={10.1109/LRA.2026.3726338},
+  url={https://doi.org/10.1109/LRA.2026.3726338}
 }
 ```
