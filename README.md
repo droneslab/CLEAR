@@ -33,9 +33,9 @@ The builder accepts a pickle containing this dictionary:
 }
 ```
 
-Both arrays must have the same shape. Coordinates use `x,y` order. For commands
-without `--map-file`, place them at `maps/wharton.pkl`,
-`humphreys.pkl`, and `rainier.pkl`.
+Both arrays must have the same shape. Coordinates use `x,y` order. The paper
+maps are included under `maps/` as `wharton.pkl`, `humphreys.pkl`, and
+`rainier.pkl`.
 
 ## Exact paper defaults
 
@@ -75,19 +75,7 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-### 2. Add the map input
-
-Create `maps/` and place the input pickle at the expected location:
-
-```bash
-mkdir -p maps
-cp /path/to/wharton.pkl maps/wharton.pkl
-```
-
-The pickle must contain `elevation` and `landcover` arrays. Their original
-dtypes must be retained; the builder does this automatically.
-
-### 3. Build the CLEAR graph
+### 2. Build the CLEAR graph
 
 ```bash
 python build_abstraction.py --map wharton
@@ -100,7 +88,7 @@ The default Wharton build uses 31,440 seeds, `alpha_bdy=0`, minimum area 2,
 cache/wharton_clear.pkl
 ```
 
-### 4. Path planning on a Map
+### 3. Path planning on a Map
 
 ```bash
 python plan_path.py --map wharton
